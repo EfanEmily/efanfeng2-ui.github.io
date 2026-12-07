@@ -1,0 +1,9 @@
+{%- if entry.doi and site.data.citations.metadata.source == 'OpenAlex' -%}
+  {%- assign doi = entry.doi | strip | downcase | remove_first: 'https://doi.org/' | remove_first: 'http://doi.org/' -%}
+  {%- assign citation = site.data.citations.papers[doi] -%}
+  {%- if citation -%}
+    {%- capture entryyear -%}
+      {{ entryyear }} · <a href="{{ citation.url | escape }}">{{ citation.citations }} {% if citation.citations == 1 %}citation{% else %}citations{% endif %} on OpenAlex</a>
+    {%- endcapture -%}
+  {%- endif -%}
+{%- endif -%}

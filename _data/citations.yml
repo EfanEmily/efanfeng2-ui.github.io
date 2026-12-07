@@ -1,23 +1,8 @@
+---
 metadata:
-  last_updated: '2026-08-29'
+  source: OpenAlex
+  last_updated: '2026-12-07'
 papers:
-  wea37XkAAAAJ:2osOgNQ5qMEC:
-    citations: 0
-    title: Chromosomal inversions and their potential impact on evolution of mosquito Aedes aegypti
-    year: '2024'
-  wea37XkAAAAJ:9yKSN-GCB0IC:
-    citations: 0
-    title: HI-C PROXIMITY LIGATION APPROACH IDENTIFIED CHROMOSOMAL REARRANGEMENTS IN CULEX PIPIENS MOSQUITOES
-    year: '2025'
-  wea37XkAAAAJ:d1gkVwhDpl0C:
-    citations: 7
-    title: Discovery and characterization of chromosomal inversions in the arboviral vector mosquito Aedes aegypti
-    year: '2024'
-  wea37XkAAAAJ:qjMakFHDy7sC:
-    citations: 0
-    title: CHROMOSOMAL REARRANGEMENTS DIFFERENTIATE SPECIES OF THE CULEX PIPIENS COMPLEX
-    year: '2025'
-  wea37XkAAAAJ:u-x6o8ySG0sC:
-    citations: 12
-    title: Chromosomal Inversions and Their Potential Impact on the Evolution of Arboviral Vector Aedes aegypti
-    year: '2025'
+  10.1093/gbe/evaf118:
+    citations: 16
+    url: https://openalex.org/W4411712558
